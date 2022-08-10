@@ -25,16 +25,27 @@ jobs:
   - ci-kubernetes-verify-master
   kubernetes-jenkins/pr-logs/directory/:
   - pull-kubernetes-conformance-kind-ga-only-parallel
+  - pull-kubernetes-conformance-kind-ga-only-parallel-1.25
   - pull-kubernetes-dependencies
+  - pull-kubernetes-dependencies-1.25
   - pull-kubernetes-e2e-gce-100-performance
+  - pull-kubernetes-e2e-gce-100-performance-1.25
   - pull-kubernetes-e2e-gce-ubuntu-containerd
+  - pull-kubernetes-e2e-gce-ubuntu-containerd-1.25
   - pull-kubernetes-e2e-kind
+  - pull-kubernetes-e2e-kind-1.25
   - pull-kubernetes-e2e-kind-ipv6
+  - pull-kubernetes-e2e-kind-ipv6-1.25
   - pull-kubernetes-integration
-  - pull-kubernetes-node-e2e
+  - pull-kubernetes-integration-1.25
   - pull-kubernetes-node-e2e-containerd
+  - pull-kubernetes-node-e2e-containerd-1.25
   - pull-kubernetes-typecheck
+  - pull-kubernetes-typecheck-1.25
   - pull-kubernetes-unit
+  - pull-kubernetes-unit-1.25
   - pull-kubernetes-verify
+  - pull-kubernetes-verify-1.25
   - pull-kubernetes-verify-govet-levee
+  - pull-kubernetes-verify-govet-levee-1.25
 recursive_artifacts: false
